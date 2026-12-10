@@ -1,6 +1,6 @@
 # Salut, moi c’est Amadou Tall 👋
 
-Développeur web et mobile full stack à Dakar. Je développe des applications métier, de l’interface à l’API, et j’explore l’IA appliquée à des usages concrets.
+Développeur web et mobile full stack à Dakar. Je suis aussi ingénieur IA spécialisé dans la création d’agents IA. Je développe des applications métier, de l’interface à l’API, et j’explore l’IA appliquée à des usages concrets.
 
 **Technos** : Laravel, Spring Boot, Next.js, Vue.js, Flutter, Firebase et PostgreSQL.
 
